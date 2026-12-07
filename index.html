@@ -3,100 +3,155 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Taste Me — North Indian, Chinese, Mughlai & Biryani, Kuldeep Singh Rd, Dumka</title>
+<title>Taste Me — North Indian, Chinese, Mughlai &amp; Biryani, Kuldeep Singh Rd, Dumka</title>
 <meta name="description" content="Taste Me, Dumka — North Indian, Chinese, Mughlai, Biryani, Ice Cream, Seafood, Shake aur Beverages. Jama Masjid complex, Kuldeep Singh Rd. Daily 10 AM – 10 PM. Price on Enquiry.">
 <style>
-:root{--bg:#eef2f7;--ink:#0f172a;--muted:#475569;--line:#cbd5e1;--accent:#1e3a5f;--accent2:#0f172a;--headbg:#0b1120;--headtext:#e2e8f0;--radius:10px}
+:root{
+  --cream:#faf3e7; --cream2:#fff8ee; --card:#fffdf8;
+  --ink:#2b1a12; --muted:#7a5c48; --line:#e8d9c3;
+  --red:#8c2f1b; --red-dark:#6e2313; --gold:#c89b3c; --gold-soft:#f3e3bd;
+  --green:#1d6b1d; --wa:#25d366; --radius:14px;
+}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--ink);line-height:1.55}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--cream);color:var(--ink);line-height:1.55}
+h1,h2,h3,.brand,.serif{font-family:Georgia,'Times New Roman',serif}
 a{text-decoration:none;color:inherit}
 img{display:block;max-width:100%}
-.topbar{position:sticky;top:0;z-index:50;background:var(--headbg);color:var(--headtext);display:flex;align-items:center;justify-content:space-between;padding:12px 16px;box-shadow:0 2px 10px rgba(0,0,0,.15);gap:10px}
-.brand{font-size:20px;font-weight:800;letter-spacing:.3px}
-.brand small{display:block;font-family:'Segoe UI',system-ui,sans-serif;font-size:11px;font-weight:500;opacity:.8;letter-spacing:.5px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px 120px}
+
+/* ---------- Topbar ---------- */
+.topbar{position:sticky;top:0;z-index:50;background:#2b1a12;color:#f7ead6;display:flex;align-items:center;justify-content:space-between;padding:12px 18px;box-shadow:0 2px 14px rgba(0,0,0,.35);gap:10px}
+.brand{font-size:24px;font-weight:800;letter-spacing:.4px;color:#fff}
+.brand em{font-style:normal;color:var(--gold)}
+.brand small{display:block;font-family:'Segoe UI',system-ui,sans-serif;font-size:11px;font-weight:500;opacity:.75;letter-spacing:.4px}
 .topbtns{display:flex;gap:8px;align-items:center}
-.wabtn{background:#25d366;color:#fff;padding:8px 14px;border-radius:var(--radius);font-weight:700;font-size:14px;white-space:nowrap}
-.cartbtn{position:relative;background:#fff;color:var(--ink);border:1px solid var(--line);padding:8px 14px;border-radius:var(--radius);font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}
-.cartcount{position:absolute;top:-8px;right:-8px;background:var(--accent);color:#fff;font-size:11px;font-weight:800;min-width:20px;height:20px;border-radius:10px;display:flex;align-items:center;justify-content:center;padding:0 5px}
-.hero{position:relative;color:#fff;overflow:hidden}
-.hero img.heroimg{width:100%;height:340px;object-fit:cover}
-.hero .overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.78));display:flex;flex-direction:column;justify-content:flex-end;padding:22px 18px}
-.hero h1{font-size:32px;line-height:1.15;margin:6px 0}
-.hero p.sub{font-size:15px;opacity:.95;max-width:560px}
-.pillrow{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
-.pill{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:5px 11px;border-radius:20px;font-size:13px;font-weight:600}
-.herobtns{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
-.btn{display:inline-block;padding:12px 20px;border-radius:var(--radius);font-weight:800;font-size:15px;text-align:center}
-.btn-wa{background:#25d366;color:#fff}
-.btn-light{background:#fff;color:var(--ink)}
-.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--accent)}
-.notice{background:#fff7ed;border-left:5px solid #f59e0b;color:#7c2d12;padding:12px 16px;margin:14px 16px;border-radius:8px;font-size:14px}
-.wrap{max-width:1060px;margin:0 auto;padding:0 16px 120px}
-.sec{margin-top:30px}
-.sec h2{font-size:24px;margin-bottom:4px}
-.sec p.lead{color:var(--muted);font-size:15px;margin-bottom:14px}
+.wabtn{background:var(--wa);color:#fff;padding:9px 15px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap}
+.cartbtn{position:relative;background:var(--cream2);color:var(--ink);border:1px solid var(--line);padding:9px 15px;border-radius:999px;font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}
+.cartcount{position:absolute;top:-8px;right:-8px;background:var(--red);color:#fff;font-size:11px;font-weight:800;min-width:20px;height:20px;border-radius:10px;display:flex;align-items:center;justify-content:center;padding:0 5px}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;color:#fff;overflow:hidden;background:#2b1a12}
+.hero img.heroimg{width:100%;height:420px;object-fit:cover;object-position:center 35%}
+.hero .overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,26,18,.15) 0%,rgba(43,26,18,.45) 45%,rgba(43,26,18,.92) 100%);display:flex;flex-direction:column;justify-content:flex-end;padding:26px 20px}
+.hero .inner{max-width:1080px;margin:0 auto;width:100%}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.hero h1{font-size:42px;line-height:1.08;margin:8px 0 6px;text-shadow:0 2px 12px rgba(0,0,0,.4)}
+.hero p.sub{font-size:16px;opacity:.96;max-width:620px}
+.pillrow{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 4px}
+.pill{background:rgba(255,248,238,.14);border:1px solid rgba(255,248,238,.45);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:600;backdrop-filter:blur(2px)}
+.herobtns{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:800;font-size:15px;text-align:center}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-light{background:var(--cream2);color:var(--ink)}
+.btn-red{background:var(--red);color:#fff}
+.btn.ghost{background:transparent;color:var(--red);border:2px solid var(--red)}
+.hero .realnote{margin-top:14px;font-size:12.5px;opacity:.85}
+
+/* ---------- Trust strip ---------- */
+.trustbar{background:var(--red-dark);color:#f7ead6}
+.trustbar .inner{max-width:1080px;margin:0 auto;padding:18px;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media(min-width:760px){.trustbar .inner{grid-template-columns:repeat(4,1fr)}}
+.trustbar .t{text-align:center}
+.trustbar .t b{display:block;font-size:17px;color:#fff}
+.trustbar .t span{font-size:12.5px;opacity:.85}
+
+/* ---------- Sections ---------- */
+.sec{margin-top:38px}
+.sec h2{font-size:28px;margin-bottom:4px;color:var(--red-dark)}
+.sec h2 .rule{color:var(--gold)}
+.sec p.lead{color:var(--muted);font-size:15px;margin-bottom:16px}
+.notice{background:#fff7ed;border-left:5px solid var(--gold);color:#7c2d12;padding:12px 16px;margin:16px auto 0;max-width:1080px;border-radius:8px;font-size:14px}
+
+/* ---------- Cuisine tiles ---------- */
+.cuisines{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(min-width:760px){.cuisines{grid-template-columns:repeat(4,1fr)}}
+.cuisine{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 14px;text-align:center;cursor:pointer;transition:transform .15s, box-shadow .15s}
+.cuisine:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(140,47,27,.15)}
+.cuisine .ico{font-size:30px;line-height:1}
+.cuisine b{display:block;font-family:Georgia,serif;font-size:16px;margin:8px 0 2px;color:var(--red-dark)}
+.cuisine span{font-size:12.5px;color:var(--muted)}
+.cuisine.on{border-color:var(--red);box-shadow:0 0 0 2px var(--red) inset}
+
+/* ---------- Menu ---------- */
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
-.chip{border:1.5px solid var(--line);background:#fff;padding:8px 15px;border-radius:30px;font-size:14px;font-weight:700;cursor:pointer}
-.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip{border:1.5px solid var(--line);background:var(--card);padding:8px 15px;border-radius:999px;font-size:14px;font-weight:700;cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--red);border-color:var(--red);color:#fff}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
 @media(min-width:760px){.grid{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:1000px){.grid{grid-template-columns:repeat(4,1fr)}}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 2px 8px rgba(43,26,18,.05)}
 .card .imgwrap{position:relative}
 .card img{width:100%;height:170px;object-fit:cover}
-.sampletag{position:absolute;top:8px;left:8px;background:rgba(0,0,0,.65);color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px}
-.sampletag.realtag{background:rgba(21,128,61,.85)}
-.card .body{padding:12px;display:flex;flex-direction:column;flex:1}
-.card h3{font-size:15px;line-height:1.3}
+.sampletag{position:absolute;top:8px;left:8px;background:rgba(43,26,18,.75);color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px}
+.sampletag.realtag{background:rgba(29,107,29,.9)}
+.card .body{padding:13px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:16px;line-height:1.3;color:var(--red-dark)}
 .card .spec{font-size:12.5px;color:var(--muted);margin:4px 0 8px}
-.price{font-size:18px;font-weight:800;color:var(--accent2)}
+.price{font-size:17px;font-weight:800;color:var(--red-dark)}
 .price small{display:block;font-size:11px;color:#b45309;font-weight:600}
-.addbtn{margin-top:auto;background:var(--accent);color:#fff;border:0;padding:10px;border-radius:10px;font-weight:800;font-size:14px;cursor:pointer;width:100%}
+.addbtn{margin-top:auto;background:var(--red);color:#fff;border:0;padding:11px;border-radius:10px;font-weight:800;font-size:14px;cursor:pointer;width:100%}
+.addbtn:hover{background:var(--red-dark)}
 .addbtn.incart{background:#16a34a}
 .qtyrow{display:none;margin-top:8px;align-items:center;justify-content:space-between}
 .qtyrow.show{display:flex}
 .qtyrow button{width:34px;height:34px;border-radius:8px;border:1.5px solid var(--line);background:#fff;font-size:18px;font-weight:800;cursor:pointer}
-.qtyrow span{font-weight:800;font-size:16px}
-.trust{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-@media(min-width:760px){.trust{grid-template-columns:repeat(4,1fr)}}
-.trust .t{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-align:center}
-.trust .t b{display:block;font-size:15px;margin-bottom:4px}
-.trust .t span{font-size:13px;color:var(--muted)}
+.qtyrow span{font-weight:800;font-size:15px}
+.note{font-size:13px;color:var(--muted);text-align:center;margin-top:18px}
+
+/* ---------- Services / why ---------- */
 .services{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-@media(min-width:760px){.services{grid-template-columns:repeat(3,1fr)}}
-.services .t{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px}
-.services .t b{display:block;font-size:15px;margin-bottom:4px}
+@media(min-width:760px){.services{grid-template-columns:repeat(4,1fr)}}
+.services .t{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px}
+.services .t .ico{font-size:26px}
+.services .t b{display:block;font-size:15px;margin:8px 0 3px;color:var(--red-dark)}
 .services .t span{font-size:13px;color:var(--muted)}
+.ratings{display:grid;grid-template-columns:repeat(1,1fr);gap:12px}
+@media(min-width:760px){.ratings{grid-template-columns:repeat(3,1fr)}}
+.ratings .r{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;text-align:center}
+.ratings .r .stars{font-size:22px;color:var(--gold);letter-spacing:2px}
+.ratings .r b{display:block;font-size:16px;margin-top:6px}
+.ratings .r span{font-size:13px;color:var(--muted)}
+
+/* ---------- Gallery ---------- */
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .gal figure{margin:0}
-.gal img{width:100%;height:230px;object-fit:cover;border-radius:14px;display:block}
-.gal figcaption{font-family:'Segoe UI',system-ui,sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-align:center;padding:9px 4px 0}
-.note{font-size:13px;color:var(--muted);text-align:center;margin-top:18px}
-.contact-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin-top:16px}
-.contact-box p{margin:6px 0;font-size:15px}
-.call-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-.hours{width:100%;border-collapse:collapse;background:#fff}
-.hours td{padding:9px 6px;border-bottom:1px solid var(--line);font-size:16px}
-.hours tr.today td{font-weight:bold;background:#e3edf8}
-.open-pill{display:inline-block;padding:7px 18px;border-radius:30px;font-weight:bold;font-size:15px;margin-bottom:14px}
-.open-pill.open{background:#e2f3e2;color:#1d6b1d}
+.gal img{width:100%;height:240px;object-fit:cover;border-radius:var(--radius);display:block}
+.gal figcaption{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);text-align:center;padding:9px 4px 0}
+.gal .realtag2{display:inline-block;background:#e2f3e2;color:var(--green);font-size:11px;font-weight:800;padding:2px 8px;border-radius:6px;margin-top:4px}
+
+/* ---------- Visit / hours ---------- */
+.open-pill{display:inline-block;padding:8px 18px;border-radius:999px;font-weight:800;font-size:15px;margin-bottom:14px}
+.open-pill.open{background:#e2f3e2;color:var(--green)}
 .open-pill.closed{background:#fbe7e7;color:#9b1c1c}
-form.enq{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px}
-form.enq label{display:block;font-weight:700;font-size:14px;margin:10px 0 4px}
-form.enq input,form.enq select,form.enq textarea{width:100%;padding:11px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;font-family:inherit}
-form.enq button{margin-top:14px;background:var(--accent);color:#fff;border:0;padding:13px 22px;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer;width:100%}
-footer{background:var(--headbg);color:#cbd5e1;text-align:center;padding:22px 16px 130px;font-size:13.5px;line-height:1.7}
+.hours{width:100%;border-collapse:collapse;background:var(--card);border-radius:var(--radius);overflow:hidden}
+.hours td{padding:11px 14px;border-bottom:1px solid var(--line);font-size:15px}
+.hours tr:last-child td{border-bottom:0}
+.hours tr.today td{font-weight:800;background:var(--gold-soft)}
+.contact-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-top:16px}
+.contact-box p{margin:7px 0;font-size:15px}
+.call-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+
+/* ---------- Enquiry ---------- */
+form.enq{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+form.enq label{display:block;font-weight:700;font-size:14px;margin:12px 0 4px}
+form.enq input,form.enq select,form.enq textarea{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;font-family:inherit;background:#fff}
+form.enq button{margin-top:16px;background:var(--red);color:#fff;border:0;padding:14px 22px;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer;width:100%}
+form.enq button:hover{background:var(--red-dark)}
+
+/* ---------- Footer / cart / fab ---------- */
+footer{background:#2b1a12;color:#d8c3ae;text-align:center;padding:26px 16px 130px;font-size:13.5px;line-height:1.8}
 footer b{color:#fff}
-footer a{color:#93c5fd}
-.cartbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:2px solid var(--accent);box-shadow:0 -4px 18px rgba(0,0,0,.18);padding:12px 16px;display:none;justify-content:space-between;align-items:center;gap:10px}
+footer a{color:var(--gold)}
+.cartbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fffdf8;border-top:2px solid var(--red);box-shadow:0 -4px 18px rgba(0,0,0,.18);padding:12px 16px;display:none;justify-content:space-between;align-items:center;gap:10px}
 .cartbar.show{display:flex}
 .cartbar .tot{font-weight:800;font-size:17px}
 .cartbar .tot small{display:block;font-size:12px;color:var(--muted);font-weight:600}
-.viewcart{background:var(--accent);color:#fff;border:0;padding:12px 20px;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer}
+.viewcart{background:var(--red);color:#fff;border:0;padding:12px 20px;border-radius:10px;font-weight:800;font-size:15px;cursor:pointer}
 .drawer{position:fixed;inset:0;z-index:70;display:none}
 .drawer.show{display:block}
-.drawer .scrim{position:absolute;inset:0;background:rgba(0,0,0,.55)}
-.drawer .panel{position:absolute;left:0;right:0;bottom:0;background:#fff;border-radius:18px 18px 0 0;max-height:82vh;overflow:auto;padding:20px 16px 26px}
+.drawer .scrim{position:absolute;inset:0;background:rgba(43,26,18,.6)}
+.drawer .panel{position:absolute;left:0;right:0;bottom:0;background:#fffdf8;border-radius:18px 18px 0 0;max-height:82vh;overflow:auto;padding:20px 16px 26px}
 .drawer h2{font-size:20px;margin-bottom:4px}
 .citem{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
 .citem img{width:64px;height:64px;object-fit:cover;border-radius:8px}
@@ -108,16 +163,24 @@ footer a{color:#93c5fd}
 .citem .rm{background:none;border:0;color:#dc2626;font-size:13px;font-weight:700;cursor:pointer}
 .dtotal{display:flex;justify-content:space-between;font-size:18px;font-weight:800;padding:14px 0}
 .dnote{font-size:13px;color:var(--muted);margin-bottom:10px}
-.orderbtn{background:#25d366;color:#fff;border:0;width:100%;padding:15px;border-radius:12px;font-weight:800;font-size:16px;cursor:pointer}
-.closebtn{background:#f1f5f9;border:0;width:100%;padding:11px;border-radius:10px;font-weight:700;margin-top:8px;cursor:pointer}
-.fab{position:fixed;right:16px;bottom:84px;z-index:65;background:#25d366;color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;box-shadow:0 4px 14px rgba(0,0,0,.3)}
-.toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%) translateY(20px);background:#111827;color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;z-index:80;opacity:0;transition:.3s;pointer-events:none;max-width:92vw;text-align:center}
+.orderbtn{background:var(--wa);color:#fff;border:0;width:100%;padding:15px;border-radius:12px;font-weight:800;font-size:16px;cursor:pointer}
+.closebtn{background:#f1e8d8;border:0;width:100%;padding:11px;border-radius:10px;font-weight:700;margin-top:8px;cursor:pointer}
+.fab{position:fixed;right:16px;bottom:84px;z-index:65;background:var(--wa);color:#fff;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.toast{position:fixed;bottom:90px;left:50%;transform:translateX(-50%) translateY(20px);background:#2b1a12;color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;z-index:80;opacity:0;transition:.3s;pointer-events:none;max-width:92vw;text-align:center}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+@media(max-width:480px){
+  .hero img.heroimg{height:560px}
+  .hero h1{font-size:32px}
+  .eyebrow{font-size:11px;letter-spacing:.14em}
+  .brand{font-size:20px}
+  .brand small{display:none}
+  .hero .overlay{padding:20px 16px}
+}
 </style>
 </head>
 <body>
 <header class="topbar">
-  <div class="brand">Taste Me<small>Jama Masjid Complex, Kuldeep Singh Rd, Dumka</small></div>
+  <div class="brand">Taste <em>Me</em><small>Family Restaurant &middot; Jama Masjid Complex, Kuldeep Singh Rd, Dumka</small></div>
   <div class="topbtns">
     <a class="wabtn" href="https://wa.me/919334576545?text=Namaste%2C%20mujhe%20Taste%20Me%20se%20order%20karna%20hai." target="_blank" rel="noopener">WhatsApp</a>
     <button class="cartbtn" onclick="openDrawer()">&#128722; Cart <span class="cartcount" id="cartCount">0</span></button>
@@ -125,57 +188,87 @@ footer a{color:#93c5fd}
 </header>
 
 <section class="hero">
-  <img class="heroimg" data-img="hero" src="" alt="Taste Me restaurant interior — real photo">
-  <div class="overlay">
-    <div class="pillrow"><span class="pill">North Indian • Chinese • Mughlai</span><span class="pill">Biryani • Seafood • Ice Cream</span><span class="pill">Jama Masjid Complex, Dumka</span></div>
+  <img class="heroimg" data-img="real3" src="" alt="Taste Me restaurant storefront — real photo">
+  <div class="overlay"><div class="inner">
+    <div class="eyebrow">Family Restaurant &middot; Dumka Main Market</div>
     <h1>Swad jo<br>yaad rahe.</h1>
-    <p class="sub">Taste Me — Jama Masjid complex, Kuldeep Singh Rd, Dumka mein. North Indian, Chinese, Mughlai, Biryani, Ice Cream, Seafood, Shake aur Beverages — pocket-friendly, family restaurant.</p>
+    <p class="sub">Taste Me — Jama Masjid complex, Kuldeep Singh Rd, Dumka. North Indian, Chinese, Mughlai, Biryani, Ice Cream, Seafood, Shake aur Beverages — everyday specials, pocket-friendly.</p>
+    <div class="pillrow"><span class="pill">North Indian &bull; Chinese &bull; Mughlai</span><span class="pill">Biryani &bull; Seafood &bull; Ice Cream</span><span class="pill">Daily 10 AM &ndash; 10 PM</span></div>
     <div class="herobtns">
       <a class="btn btn-wa" href="https://wa.me/919334576545?text=Namaste%2C%20mujhe%20Taste%20Me%20se%20order%20karna%20hai.">WhatsApp par Order Karein</a>
-      <a class="btn btn-light" href="#shop">Products Dekhein &darr;</a>
+      <a class="btn btn-light" href="#shop">Menu Dekhein &darr;</a>
     </div>
-  </div>
+    <p class="realnote">Upar ki photo restaurant ki asli storefront photo hai.</p>
+  </div></div>
 </section>
 
-<div class="notice">⚠️ <b>Demo website:</b> Is site par dikh rahi dish photos <b>SAMPLE</b> hain — asli menu aur sahi rate WhatsApp par message karke confirm karein. Restaurant ki interior aur storefront photos asli photos hain. Ye demo Web Wala ne Taste Me ke liye banayi hai.</div>
+<div class="trustbar"><div class="inner">
+  <div class="t"><b>3.6&#9733; &middot; 91 ratings</b><span>Justdial</span></div>
+  <div class="t"><b>3.9&#9733; &middot; 79 reviews</b><span>Crazy Masala</span></div>
+  <div class="t"><b>Daily 10 AM &ndash; 10 PM</b><span>Har din khula</span></div>
+  <div class="t"><b>Home Delivery + Table Order</b><span>Table T1&ndash;T12</span></div>
+</div></div>
+
+<div class="notice">&#9888;&#65039; <b>Demo website:</b> Is site par dikh rahi dish photos <b>SAMPLE</b> hain — asli menu aur sahi rate WhatsApp par message karke confirm karein. Restaurant ki interior aur storefront photos asli photos hain. Ye demo Web Wala ne Taste Me ke liye banayi hai.</div>
 
 <div class="wrap">
   <section class="sec" id="shop">
-    <h2>🍽️ Menu — Order Karein</h2>
-    <p class="lead">Pasand aaya khana cart mein daalein — <b>Home Delivery</b> ke liye ya <b>Table T1–T12</b> chun kar restaurant mein order karein, phir <b>Order on WhatsApp</b> dabayein. Har dish ka rate <b>Price on Enquiry</b> hai.</p>
+    <h2><span class="rule">&#10022;</span> Menu &mdash; Order Karein</h2>
+    <p class="lead">Pasand aaya khana cart mein daalein — <b>Home Delivery</b> ke liye ya <b>Table T1&ndash;T12</b> chun kar restaurant mein order karein, phir <b>Order on WhatsApp</b> dabayein. Har dish ka rate <b>Price on Enquiry</b> hai.</p>
     <div class="chips" id="chips"></div>
     <div class="grid" id="grid"></div>
     <p class="note">* Dish photos sample hain — asli menu aur rate WhatsApp par confirm karein.</p>
   </section>
 
   <section class="sec" id="services">
-    <h2>🍛 Hamari Specialities</h2>
-    <p class="lead">Restaurant ki cuisines ke hisaab se — North Indian, Chinese, Mughlai aur Biryani.</p>
-    <div class="services"><div class="t"><b>North Indian</b><span>North Indian dishes — everyday specials</span></div><div class="t"><b>Chinese</b><span>Chinese dishes — noodles aur fried rice</span></div><div class="t"><b>Mughlai</b><span>Mughlai dishes — rich, flavourful</span></div><div class="t"><b>Biryani</b><span>Biryani — restaurant ki pehchaan</span></div><div class="t"><b>Seafood</b><span>Seafood — restaurant ki speciality</span></div><div class="t"><b>Home Delivery</b><span>Ghar par khana — WhatsApp par order karein</span></div><div class="t"><b>Table Order T1–T12</b><span>Restaurant mein baith kar order karein</span></div><div class="t"><b>Ice Cream & Shakes</b><span>Ice cream, shake aur beverages</span></div></div>
+    <h2><span class="rule">&#10022;</span> Hamari Cuisines</h2>
+    <p class="lead">Ek hi chhat ke neeche — North Indian, Chinese, Mughlai, Biryani, Ice Cream, Seafood, Shake aur Beverages. Kisi bhi cuisine par tap karke uska menu dekhein.</p>
+    <div class="cuisines" id="cuisines"></div>
   </section>
 
   <section class="sec">
-    <h2>&#11088; Kyun Taste Me?</h2>
-    <p class="lead">Dumka Main Market mein — family restaurant, pocket-friendly.</p>
-    <div class="trust"><div class="t"><b>North Indian • Chinese • Mughlai</b><span>Multi-cuisine</span></div><div class="t"><b>Biryani • Seafood</b><span>Restaurant ki speciality</span></div><div class="t"><b>3.6★ / 91 Justdial Ratings</b><span>Pocket-friendly</span></div><div class="t"><b>Home Delivery + Table Order</b><span>T1–T12</span></div></div>
+    <h2><span class="rule">&#10022;</span> Kyun Taste Me?</h2>
+    <p class="lead">Dumka Main Market mein — family restaurant, pocket-friendly, everyday specials.</p>
+    <div class="services">
+      <div class="t"><div class="ico">&#127836;</div><b>Multi-Cuisine</b><span>North Indian, Chinese, Mughlai — ek hi jagah</span></div>
+      <div class="t"><div class="ico">&#127828;</div><b>Biryani</b><span>Biryani aur fast food — storefront ki pehchaan</span></div>
+      <div class="t"><div class="ico">&#128031;</div><b>Seafood</b><span>Seafood — Crazy Masala list ki pick</span></div>
+      <div class="t"><div class="ico">&#127846;</div><b>Ice Cream &amp; Shakes</b><span>Ice cream, shake aur beverages</span></div>
+      <div class="t"><div class="ico">&#128230;</div><b>Home Delivery</b><span>Ghar par khana — WhatsApp par order karein</span></div>
+      <div class="t"><div class="ico">&#127860;</div><b>Table Order T1&ndash;T12</b><span>Restaurant mein baith kar order karein</span></div>
+      <div class="t"><div class="ico">&#128176;</div><b>Pocket-Friendly</b><span>Everyday specials aur exclusives</span></div>
+      <div class="t"><div class="ico">&#128106;</div><b>Family Restaurant</b><span>Parivaar ke saath khaane ki jagah</span></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2><span class="rule">&#10022;</span> Ratings</h2>
+    <p class="lead">Directory listings par Taste Me ki ratings — source ke saath.</p>
+    <div class="ratings">
+      <div class="r"><div class="stars">&#9733;&#9733;&#9733;&#9734;&#9734;</div><b>3.6&#9733; &middot; 91 ratings</b><span>Justdial</span></div>
+      <div class="r"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div><b>3.9&#9733; &middot; 79 reviews</b><span>Crazy Masala</span></div>
+      <div class="r"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><b>4.8&#9733; &middot; 12 verified reviews</b><span>BIZIT directory rating</span></div>
+    </div>
   </section>
 
   <section class="sec" id="gallery">
-    <h2>Gallery</h2>
-    <p class="lead">Restaurant ki jhalak — interior aur storefront.</p>
-    <div class="gal">    <figure><img data-img="real1" src="" alt="Restaurant interior — real photo" loading="lazy"><figcaption>Restaurant interior — real photo</figcaption></figure>
-    <figure><img data-img="real2" src="" alt="Restaurant interior — real photo" loading="lazy"><figcaption>Restaurant interior — real photo</figcaption></figure>
-    <figure><img data-img="real3" src="" alt="Restaurant storefront — real photo" loading="lazy"><figcaption>Restaurant storefront — real photo</figcaption></figure>
-    <figure><img data-img="food1" src="" alt="Food — sample photo" loading="lazy"><figcaption>Food — sample photo</figcaption></figure>
-    <figure><img data-img="food2" src="" alt="Restaurant — sample photo" loading="lazy"><figcaption>Restaurant — sample photo</figcaption></figure>
-    <figure><img data-img="food5" src="" alt="Food — sample photo" loading="lazy"><figcaption>Food — sample photo</figcaption></figure>
-    <figure><img data-img="food8" src="" alt="Restaurant interior — sample photo" loading="lazy"><figcaption>Restaurant interior — sample photo</figcaption></figure>
-    <figure><img data-img="food9" src="" alt="Restaurant — sample photo" loading="lazy"><figcaption>Restaurant — sample photo</figcaption></figure></div>
+    <h2><span class="rule">&#10022;</span> Gallery</h2>
+    <p class="lead">Restaurant ki jhalak — interior aur storefront ki asli photos.</p>
+    <div class="gal">
+      <figure><img data-img="real1" src="" alt="Restaurant interior with celebration decor — real photo"><figcaption>Restaurant interior — real photo<br><span class="realtag2">Real Photo</span></figcaption></figure>
+      <figure><img data-img="real2" src="" alt="Restaurant interior, green and yellow walls — real photo"><figcaption>Restaurant interior — real photo<br><span class="realtag2">Real Photo</span></figcaption></figure>
+      <figure><img data-img="real3" src="" alt="Restaurant storefront — real photo"><figcaption>Restaurant storefront — real photo<br><span class="realtag2">Real Photo</span></figcaption></figure>
+      <figure><img data-img="food1" src="" alt="Food — sample photo" loading="lazy"><figcaption>Food — sample photo</figcaption></figure>
+      <figure><img data-img="food2" src="" alt="Food — sample photo" loading="lazy"><figcaption>Food — sample photo</figcaption></figure>
+      <figure><img data-img="food5" src="" alt="Food — sample photo" loading="lazy"><figcaption>Food — sample photo</figcaption></figure>
+      <figure><img data-img="food8" src="" alt="Food — sample photo" loading="lazy"><figcaption>Food — sample photo</figcaption></figure>
+      <figure><img data-img="food9" src="" alt="Food — sample photo" loading="lazy"><figcaption>Food — sample photo</figcaption></figure>
+    </div>
     <p class="note">* Restaurant interior aur storefront photos asli photos hain; baaki photos sample photos hain.</p>
   </section>
 
   <section class="sec" id="visit">
-    <h2>&#128205; Visit Karein / Sampark Karein</h2>
+    <h2><span class="rule">&#10022;</span> Visit Karein / Sampark Karein</h2>
     <p class="lead">Jama Masjid complex, Kuldeep Singh Rd, opp. Shani Mandir Road, Dumka — restaurant aaiye, khaana khaiye.</p>
     <span class="open-pill" id="open-pill">Checking hours&hellip;</span>
     <table class="hours" id="hours-table"></table>
@@ -184,7 +277,7 @@ footer a{color:#93c5fd}
       <p><b>Phone:</b> <a href="tel:+919334576545">+91 93345 76545</a></p>
       <p><b>Hours:</b> Daily 10:00 AM – 10:00 PM</p>
       <div class="call-row">
-        <a class="btn" href="tel:+919334576545">Call Now</a>
+        <a class="btn btn-red" href="tel:+919334576545">Call Now</a>
         <a class="btn ghost" href="https://wa.me/919334576545?text=Namaste%2C%20mujhe%20Taste%20Me%20se%20order%20karna%20hai.">WhatsApp Us</a>
         <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Taste%20Me%2C%20Jama%20Masjid%20complex%2C%20Kuldeep%20Singh%20Rd%2C%20Dumka%20814101" target="_blank" rel="noopener">Get Directions &rarr;</a>
       </div>
@@ -192,7 +285,7 @@ footer a{color:#93c5fd}
   </section>
 
   <section class="sec" id="enquiry">
-    <h2>&#9993;&#65039; Enquiry Bhejein</h2>
+    <h2><span class="rule">&#10022;</span> Enquiry Bhejein</h2>
     <p class="lead">Koi sawaal ho ya rate jaanna ho — naam aur message likhein, WhatsApp par bhej dein.</p>
     <form class="enq" onsubmit="return sendEnquiry(event)">
       <label for="f-name">Aapka Naam</label>
@@ -200,7 +293,7 @@ footer a{color:#93c5fd}
       <label for="f-phone">Phone Number</label>
       <input id="f-phone" type="tel" placeholder="e.g. 98765 43210" required>
       <label for="f-interest">Kis baare mein?</label>
-      <select id="f-interest"><option>Biryani</option><option>North Indian</option><option>Chinese</option><option>Seafood</option><option>Ice Cream</option><option>Shake</option><option>Beverages</option><option>General enquiry</option></select>
+      <select id="f-interest"><option>Biryani</option><option>North Indian</option><option>Chinese</option><option>Mughlai</option><option>Seafood</option><option>Ice Cream</option><option>Shake</option><option>Beverages</option><option>General enquiry</option></select>
       <label for="f-msg">Message</label>
       <textarea id="f-msg" rows="3" placeholder="e.g. Aaj ka rate kya hai?" required></textarea>
       <button type="submit">WhatsApp par Enquiry Bhejein</button>
@@ -229,9 +322,9 @@ footer a{color:#93c5fd}
     <p class="dnote">Order WhatsApp par jayega — dukaan se rate confirm hoga.</p>
     <div id="cartItems"></div>
     <div class="dtotal"><span>Items</span><span id="cartTotal">0</span></div>
-    <label style="font-weight:700;font-size:14px">Order Type</label><select id="orderType" style="width:100%;padding:11px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;margin:6px 0 12px"><option>Home Delivery</option><option>Table T1</option><option>Table T2</option><option>Table T3</option><option>Table T4</option><option>Table T5</option><option>Table T6</option><option>Table T7</option><option>Table T8</option><option>Table T9</option><option>Table T10</option><option>Table T11</option><option>Table T12</option></select>
+    <label style="font-weight:700;font-size:14px">Order Type</label><select id="orderType" style="width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;margin:6px 0 12px"><option>Home Delivery</option><option>Table T1</option><option>Table T2</option><option>Table T3</option><option>Table T4</option><option>Table T5</option><option>Table T6</option><option>Table T7</option><option>Table T8</option><option>Table T9</option><option>Table T10</option><option>Table T11</option><option>Table T12</option></select>
     <label style="font-weight:700;font-size:14px">Aapka Naam</label>
-    <input id="custName" type="text" placeholder="Apna naam likhein" style="width:100%;padding:11px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;margin:6px 0 12px">
+    <input id="custName" type="text" placeholder="Apna naam likhein" style="width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font-size:15px;margin:6px 0 12px">
     <button class="orderbtn" onclick="orderWhatsApp()">Order on WhatsApp</button>
     <button class="closebtn" onclick="closeDrawer()">Aur Products Dekhein</button>
   </div>
@@ -273,11 +366,13 @@ renderHours();
 var WA='919334576545';
 var TABLE_ORDER=true;
 var PRODUCTS=[{"id": 1, "name": "Chicken Biryani", "cat": "Biryani", "spec": "Biryani | Chicken", "img": "food1", "sample": true}, {"id": 2, "name": "Veg Biryani", "cat": "Biryani", "spec": "Biryani | Veg", "img": "food2", "sample": true}, {"id": 3, "name": "Butter Chicken", "cat": "North Indian", "spec": "North Indian | Chicken", "img": "food3", "sample": true}, {"id": 4, "name": "Paneer Butter Masala", "cat": "North Indian", "spec": "North Indian | Paneer", "img": "food4", "sample": true}, {"id": 5, "name": "Hakka Noodles", "cat": "Chinese", "spec": "Chinese | Noodles", "img": "food5", "sample": true}, {"id": 6, "name": "Fried Rice", "cat": "Chinese", "spec": "Chinese | Rice", "img": "food6", "sample": true}, {"id": 7, "name": "Fish Curry", "cat": "Seafood", "spec": "Seafood | Fish", "img": "food7", "sample": true}, {"id": 8, "name": "Ice Cream Sundae", "cat": "Ice Cream", "spec": "Ice Cream | Dessert", "img": "food8", "sample": true}, {"id": 9, "name": "Cold Coffee Shake", "cat": "Shake", "spec": "Shake | Cold Coffee", "img": "food9", "sample": true}, {"id": 10, "name": "Masala Chai", "cat": "Beverages", "spec": "Beverages | Chai", "img": "food10", "sample": true}];
+var CUISINES=[{"name":"North Indian","ico":"&#127836;","desc":"Butter chicken, paneer aur North Indian dishes"},{"name":"Chinese","ico":"&#127836;","desc":"Noodles aur fried rice"},{"name":"Mughlai","ico":"&#127869;","desc":"Rich, flavourful Mughlai dishes"},{"name":"Biryani","ico":"&#127828;","desc":"Chicken aur veg biryani"},{"name":"Ice Cream","ico":"&#127846;","desc":"Ice cream aur desserts"},{"name":"Seafood","ico":"&#128031;","desc":"Fish curry aur seafood — list ki pick"},{"name":"Shake","ico":"&#129380;","desc":"Cold coffee shake aur shakes"},{"name":"Beverages","ico":"&#9749;","desc":"Masala chai aur beverages"}];
 var cart={};
 var activeCat='All';
 function cats(){var s=['All'];PRODUCTS.forEach(function(p){if(s.indexOf(p.cat)<0)s.push(p.cat)});return s;}
 function renderChips(){document.getElementById('chips').innerHTML=cats().map(function(c){return '<button class="chip'+(c===activeCat?' on':'')+'" onclick="setCat(\''+c+'\')">'+c+'</button>'}).join('');}
-function setCat(c){activeCat=c;renderChips();renderGrid();}
+function setCat(c){activeCat=c;renderChips();renderGrid();renderCuisines();var el=document.getElementById('shop');if(el)el.scrollIntoView({behavior:'smooth'});}
+function renderCuisines(){document.getElementById('cuisines').innerHTML=CUISINES.map(function(c){return '<div class="cuisine'+(c.name===activeCat?' on':'')+'" onclick="setCat(\''+c.name+'\')"><div class="ico">'+c.ico+'</div><b>'+c.name+'</b><span>'+c.desc+'</span></div>'}).join('');}
 function renderGrid(){
   var list=PRODUCTS.filter(function(p){return activeCat==='All'||p.cat===activeCat});
   document.getElementById('grid').innerHTML=list.map(function(p){
@@ -333,7 +428,7 @@ function showToast(msg){
   if(toastTimer) clearTimeout(toastTimer);
   toastTimer=setTimeout(function(){ t.classList.remove('show'); },3500);
 }
-renderChips();renderGrid();
+renderChips();renderGrid();renderCuisines();
 </script>
 </body>
 </html>
